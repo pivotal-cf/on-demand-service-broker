@@ -1,7 +1,7 @@
 code.cloudfoundry.org/brokerapi/v13 v13.0.25 h1:mpQkk2SJd6olzE4QhvYLDfgK2BmDsIRa8Ba0H1FS77E=
 code.cloudfoundry.org/brokerapi/v13 v13.0.25/go.mod h1:MlGn59Dys13Ww6CXlSM3eTiVvKyQm9X71RGDrUb1b6c=
-code.cloudfoundry.org/clock v1.98.0 h1:neA8ePBRIvsuHipMGJwkwLh8kVeLYSE+lDoFWVij+oo=
-code.cloudfoundry.org/clock v1.98.0/go.mod h1:Yydpbnc2Ov0jqTYHgQ9JIwUD9FkpQoNi6QA5FA/ni1U=
+code.cloudfoundry.org/clock v1.99.0 h1:6NYS3ovaBBUl813ueIcLUUkPFzTbu+k2/AKark0dJ6E=
+code.cloudfoundry.org/clock v1.99.0/go.mod h1:/t4KyzU1o/rmuqjh6EvOoOA2WotXRQhEUr8X/KlSuho=
 code.cloudfoundry.org/credhub-cli v0.0.0-20251215140710-93274ab0250e h1:T5Q5vJn1bWY/MReMAhEbBwIpnbdwlYGQjdrePrb/Gss=
 code.cloudfoundry.org/credhub-cli v0.0.0-20251215140710-93274ab0250e/go.mod h1:GYCOuurEFZoAhzbkQryUXhbTwTN/6r3ZXZKDsLx/+d8=
 code.cloudfoundry.org/lager/v3 v3.99.0 h1:8Tmr5dQ89jonkxwdEE7Oqa7pMM0zmqqzr2fcFH8Jmyw=
@@ -18,8 +18,8 @@ github.com/bmatcuk/doublestar v1.3.4 h1:gPypJ5xD31uhX6Tf54sDPUOBXTqKH4c9aPY66CyQ
 github.com/bmatcuk/doublestar v1.3.4/go.mod h1:wiQtGV+rzVYxB7WIlirSN++5HPtPlXEo9MEoZQC/PmE=
 github.com/cloudfoundry-community/go-uaa v0.5.3 h1:qXIlec67hVywjVX2O44N/pE+Y7VZOUBQLuC2/eZT96o=
 github.com/cloudfoundry-community/go-uaa v0.5.3/go.mod h1:tMrpg5RhxKyDm0LhTTyX0ZgyUCwExiHd60dIw1Ei/r0=
-github.com/cloudfoundry/bosh-cli/v7 v7.9.19 h1:H97nJOuHjK6YCUoQdnpQqNXEruO4GqQlVbvMV9tW+VA=
-github.com/cloudfoundry/bosh-cli/v7 v7.9.19/go.mod h1:bXcsdfYP3B1vMMNuGdgXDgfMUTHuiTwVGwrcNAm0REA=
+github.com/cloudfoundry/bosh-cli/v7 v7.11.4 h1:ZsrmlHqyINl+avqzZu7+F3BHBkzH1hf3xPXwavxWNe0=
+github.com/cloudfoundry/bosh-cli/v7 v7.11.4/go.mod h1:iUp8GJuYrwg4gh7EE36WbsWmIIoq04NfnC2xH2l5ToA=
 github.com/cloudfoundry/bosh-utils v0.0.681 h1:Rldw0AxQOB4ayS9qc+siLAA1LF/XJLEPv7xTLPYtldk=
 github.com/cloudfoundry/bosh-utils v0.0.681/go.mod h1:SWw+oHbMu6LjyQIEwIfTq1U9aHjROOK6fSYkjyOIdN4=
 github.com/cloudfoundry/go-socks5 v0.0.0-20250423223041-4ad5fea42851 h1:oy59UYcspoP44ggE8DM3kjxl1+sTFd802bbZlBBhBMk=
@@ -34,8 +34,8 @@ github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSs
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/fsnotify/fsnotify v1.4.7/go.mod h1:jwhsz4b93w/PPRr/qN1Yymfu8t87LnFCMoQvtojpjFo=
 github.com/fsnotify/fsnotify v1.4.9/go.mod h1:znqG4EE+3YCdAaPaxE2ZRY/06pZUdp0tY4IgpuI1SZQ=
-github.com/fsnotify/fsnotify v1.9.0 h1:2Ml+OJNzbYCTzsxtv8vKSFD9PbJjmhYF14k/jKC7S9k=
-github.com/fsnotify/fsnotify v1.9.0/go.mod h1:8jBTzvmWwFyi3Pb8djgCCO5IBqzKJ/Jwo8TRcHyHii0=
+github.com/fsnotify/fsnotify v1.10.1 h1:b0/UzAf9yR5rhf3RPm9gf3ehBPpf0oZKIjtpKrx59Ho=
+github.com/fsnotify/fsnotify v1.10.1/go.mod h1:TLheqan6HD6GBK6PrDWyDPBaEV8LspOxvPSjC+bVfgo=
 github.com/gabriel-vasile/mimetype v1.4.13 h1:46nXokslUBsAJE/wMsp5gtO500a4F3Nkz9Ufpk2AcUM=
 github.com/gabriel-vasile/mimetype v1.4.13/go.mod h1:d+9Oxyo1wTzWdyVUPMmXFvp4F9tea18J8ufA774AB3s=
 github.com/gkampitakis/ciinfo v0.3.5 h1:DBDxDsyaU4NPX5cP9xb0GtrexgeVHprzN3GnJnESv4g=
