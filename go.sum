@@ -16,8 +16,8 @@ github.com/blang/semver/v4 v4.0.0 h1:1PFHFE6yCCTv8C1TeyNNarDzntLi7wMI5i/pzqYIsAM
 github.com/blang/semver/v4 v4.0.0/go.mod h1:IbckMUScFkM3pff0VJDNKRiT6TG/YpiHIM2yvyW5YoQ=
 github.com/bmatcuk/doublestar v1.3.4 h1:gPypJ5xD31uhX6Tf54sDPUOBXTqKH4c9aPY66CyQrS0=
 github.com/bmatcuk/doublestar v1.3.4/go.mod h1:wiQtGV+rzVYxB7WIlirSN++5HPtPlXEo9MEoZQC/PmE=
-github.com/cloudfoundry-community/go-uaa v0.5.3 h1:qXIlec67hVywjVX2O44N/pE+Y7VZOUBQLuC2/eZT96o=
-github.com/cloudfoundry-community/go-uaa v0.5.3/go.mod h1:tMrpg5RhxKyDm0LhTTyX0ZgyUCwExiHd60dIw1Ei/r0=
+github.com/cloudfoundry-community/go-uaa v0.5.4 h1:H+aYTlCSKBucgU3bPdghmGoBYI+OcP1J7ko2I+rKMTo=
+github.com/cloudfoundry-community/go-uaa v0.5.4/go.mod h1:lXAisKo3cfQHtsOvk0t5DgEb4g7ltSpQU5lbmIiEZpI=
 github.com/cloudfoundry/bosh-cli/v7 v7.9.19 h1:H97nJOuHjK6YCUoQdnpQqNXEruO4GqQlVbvMV9tW+VA=
 github.com/cloudfoundry/bosh-cli/v7 v7.9.19/go.mod h1:bXcsdfYP3B1vMMNuGdgXDgfMUTHuiTwVGwrcNAm0REA=
 github.com/cloudfoundry/bosh-utils v0.0.681 h1:Rldw0AxQOB4ayS9qc+siLAA1LF/XJLEPv7xTLPYtldk=
